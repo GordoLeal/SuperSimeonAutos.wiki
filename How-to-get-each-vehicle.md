@@ -1,4 +1,5 @@
 This page is under construction, expect missing images.
+
 Important:
 For patch 1.27: Need returning player bonus enabled in p1.27, current patch don't need this since R* gave it to everyone.
 
