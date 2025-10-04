@@ -7,4 +7,6 @@ Sometimes an accident can happen, you lost your progress, and now you need to ad
 3) In game, hold the GET IN COVER + JUMP buttons (By default Q + Space). Because of Rockstar reasons, make sure your character is NOT inside an interior.
 4) the game should update everything correctly.
 
+tip: you can do the same thing to remove vehicles by adding a **-** instead of +
+
 >Easter Egg: if you need to add Ortega's trailer, you have to manually write: (PROPTRAILER)+ in the SSA_MissingVehicles.txt
